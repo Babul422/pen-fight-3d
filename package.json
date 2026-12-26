@@ -1,8 +1,22 @@
 {
-  "name": "pen-fight",
+  "name": "pen-fight-3d",
   "private": true,
   "version": "1.0.0",
+  "description": "A cinematic 3D pen-fight game built with Three.js, Rapier physics, and Vite.",
   "type": "module",
+  "author": "Babul422",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Babul422/pen-fight-3d.git"
+  },
+  "keywords": [
+    "threejs",
+    "rapier",
+    "3d-game",
+    "pen-fight",
+    "webgl",
+    "vite"
+  ],
   "scripts": {
     "dev": "vite --port 5178 --strictPort",
     "build": "vite build",
